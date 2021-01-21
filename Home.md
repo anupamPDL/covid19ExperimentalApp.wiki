@@ -1,0 +1,2 @@
+Welcome to the covid19ExperimentalApp wiki!
+![](https://github.com/anupamPDL/covid19ExperimentalApp/blob/main/screenshots/Screenshot_1611199384.png)![](https://github.com/anupamPDL/covid19ExperimentalApp/blob/main/screenshots/Screenshot_1611199390.png)![](https://github.com/anupamPDL/covid19ExperimentalApp/blob/main/screenshots/Screenshot_1611199395.png)
